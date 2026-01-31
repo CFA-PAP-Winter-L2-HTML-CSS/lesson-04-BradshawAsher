@@ -1,3 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 html {
     color-scheme: light;
     height: 100%;
@@ -49,3 +52,28 @@ main {
 
 
 /* ======= Practice Session ======*/
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.caption {
+    font-size: 0.85em;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.vote-title {
+    color: green;
+}
+
+.votes img {
+    width: 24px;
+    height: auto;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#bigger{
+    font-size: 175%;
+}
